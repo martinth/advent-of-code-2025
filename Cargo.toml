@@ -1,0 +1,16 @@
+[package]
+name = "advent-of-code-2025"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+
+[dependencies]
+anyhow = "1.0.100"
+aoc-parse = "0.2.18"
+simple-log = "2.4.0"
+ctor = "0.6.1"
+
+[[bin]]
+name = "day_01"
+path = "src/day_01/main.rs"
